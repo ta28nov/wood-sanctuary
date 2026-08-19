@@ -1,0 +1,41 @@
+# Root gitignore for wood-sanctuary project
+
+# Dependencies
+node_modules/
+
+# Next.js build output
+web/.next/
+web/out/
+web/build/
+web/.vercel/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
+web/next-env.d.ts
+
+# Misc logs and generated
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Project specific ignores
+optimized_scroll_frames/
+bandicam *.mp4
+*.mp4
